@@ -50,8 +50,7 @@ which python
 ## $WORK/fc_env/bin/python
 
 # Fetch other dependencies.
-git clone https://github.com/PacificBiosciences/FALCON-module.git
-## Cloning into 'FALCON-module'...
+git clone git://github.com/pb-cdunn/FALCON-module.git
 
 # Fetch submodules.
 cd FALCON-module
